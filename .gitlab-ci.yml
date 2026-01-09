@@ -1,0 +1,11 @@
+image: mobiledevops/flutter-sdk-image:1.22.5
+
+stages:
+    - build
+
+release_build:
+    stage: build
+    tags:
+      - shared
+    script:
+        - flutter build apk
